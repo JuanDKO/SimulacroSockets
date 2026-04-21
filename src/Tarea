@@ -1,0 +1,26 @@
+Implementar un sistema cliente-servidor multicliente donde los usuarios puedan enviarse
+mensajes entre sí.
+
+- El servidor acepta múltiples clientes
+- Cada cliente tiene un nick
+
+
+1 - Conexión y registro de usuario (3 puntos)
+Cuando un cliente se conecta se le pide su Nick y se notifica a todos los clientes que se ha
+conectado: [Ana] se ha conectado
+
+
+2 - Envío de mensajes (2,5 puntos)
+Cada cliente puede enviar un mensaje, y esté, re-enviarse a todos los usuarios. [Ana]: Hola
+a todos
+
+Pista: El cliente debe tener: un hilo que escuche constantemente al servidor + el hilo
+principal que envía mensajes.
+3 - Spammer de mensajes (2,5 puntos)
+Al finalizar el programa en el servidor, se debe mostrar el usuario que ha mandado más
+mensajes.
+4 - Mensajes privados (2 puntos)
+Añade la posibilidad de enviar mensajes privados entre clientes. La sintaxis para envíar un
+mensaje privado es: /privado NICK MENSAJE. En caso de que el usuario no exista o no
+esté conectado, el servidor contesta directamente al cliente diciendo que el Usuario
+NICKNAME no está conectado o no existe.
